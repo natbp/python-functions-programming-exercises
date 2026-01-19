@@ -1,6 +1,6 @@
 # Your code goes here:
-def render_person(param):
-    return param
+def render_person(name, date_birth, eyes_color, age, sex):
+    return name+" is a "+str(age)+" years old "+sex+" born in "+date_birth+" with "+eyes_color+" eyes"
 
 
 # Do not edit below this line
